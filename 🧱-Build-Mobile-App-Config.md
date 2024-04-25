@@ -1,4 +1,4 @@
-This workflow manages the NonProd RDS clusters based on a specified action and environment.
+This workflow manages the NonProd and PREP RDS clusters based on a specified action and environment.
 
 ## Workflow Triggers:
 ### Manual Trigger
