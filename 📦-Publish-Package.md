@@ -8,7 +8,7 @@ This workflow is called from the mes-microservice-common DES repository when pus
 ## Environment Variables
 | Name         | Description                                |
 |--------------|--------------------------------------------|
-| ACCESS_TOKEN | Access token for authentication with the npm registry |
+| ACCESS_TOKEN | The access token required to access the DVSA private packages |
 | VERSION_BUMPED | Flag indicating whether the package version has been bumped |
 
 ## Inputs
