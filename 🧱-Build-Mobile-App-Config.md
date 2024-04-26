@@ -5,9 +5,6 @@ Builds the DES Mobile App Intune config for the selected environment utilising t
 ### Manual Trigger
 The workflow can be manually triggered by selecting the required environment from the GitHub Actions workflow dispatch UI.
 
-## Environment Variables
-N/A
-
 ## Inputs
 | Name          | Description          | Options                |
 |---------------|----------------------|------------------------|
