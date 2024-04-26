@@ -2,7 +2,7 @@
 This reusable workflow automates the cleanup of cached data associated with closed pull request branches in a GitHub repository.
 
 ## Workflow Triggers
-### On Workflow call
+### On Workflow Call
 This workflow is called from other DES repositories when pull requests are closed. 
 
 ## Environment Variables
