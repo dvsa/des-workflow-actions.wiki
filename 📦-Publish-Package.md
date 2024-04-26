@@ -1,20 +1,21 @@
 ## Description
+This reusable workflow is designed to publish a package to npm or another npm registry using GitHub Actions.
 
 ## Workflow Triggers
-### Manual Trigger
-/
-### Scheduled Trigger
-/
-### On Push to Develop 
-/
-### Other
+### On Workflow Call
+This workflow is called from the mes-microservice-common DES repository when pushing into the develop branch.
 
 ## Environment Variables
+| Name         | Description                                |
+|--------------|--------------------------------------------|
+| ACCESS_TOKEN | Access token for authentication with the npm registry |
+| VERSION_BUMPED | Flag indicating whether the package version has been bumped |
 
 ## Inputs
-| Name          | Description          | Options                |
-|---------------|----------------------|------------------------|
-| input_name_1  | Description of input | Option 1, Option 2, ...|
-| input_name_2  | Description of input | Option 1, Option 2, ...|
-| input_name_3  | Description of input | Option 1, Option 2, ...|
+| Name               | Description                            | Options |
+|--------------------|----------------------------------------|---------|
+| WORKING_DIRECTORY | The working directory for the package | N/A |
+| PACKAGE_NAME | The name of the package to be published | N/A |
+
 ## Notes
+- Ensure that the `ACCESS_TOKEN` secret is correctly set in the repository/organisation secrets.
