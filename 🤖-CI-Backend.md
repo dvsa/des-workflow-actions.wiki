@@ -3,7 +3,7 @@ This reusable workflow automates Continuous Integration (CI) tasks for a Node.js
 
 ## Workflow Triggers
 ### On Workflow Call
-This workflow is called from the DES backend service repositories when a pull requests into the develop branch or a release branch is opened.
+This workflow is called from the DES backend service repositories when a pull request into the develop branch or a release branch is opened.
 
 ## Environment Variables
 | Name              | Description                      | 
