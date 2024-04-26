@@ -8,10 +8,7 @@ This workflow is called from other DES repositories when pull requests are close
 ## Environment Variables
 | Name      | Description                                |
 |-----------|--------------------------------------------|
-| GH_TOKEN  | GitHub token used for authentication and authorization. |
-
-## Inputs
-N/A
+| GH_TOKEN  | GitHub token used for authentication and authorization |
 
 ## Notes
 - The workflow utilises the GitHub CLI extension for actions (gh-actions-cache) to interact with the GitHub API and manage cached data.
