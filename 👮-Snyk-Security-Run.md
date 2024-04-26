@@ -1,20 +1,16 @@
 ## Description
+This reusable workflow utilises the Snyk CLI to check for vulnerabilities in Node.js projects.
 
 ## Workflow Triggers
-### Manual Trigger
-/
-### Scheduled Trigger
-/
-### On Push to Develop 
-/
-### Other
+### On Workflow Call
+This workflow is called from other DES repositories when pushing to any branch. 
 
 ## Environment Variables
+| Name          | Description                                |
+|---------------|--------------------------------------------|
+| SNYK_TOKEN    | Snyk token used for authentication |
 
-## Inputs
-| Name          | Description          | Options                |
-|---------------|----------------------|------------------------|
-| input_name_1  | Description of input | Option 1, Option 2, ...|
-| input_name_2  | Description of input | Option 1, Option 2, ...|
-| input_name_3  | Description of input | Option 1, Option 2, ...|
 ## Notes
+- A Snyk token is required for authenticate with the Snyk service.
+- The `snyk/actions/node` action is used for integration with Snyk.
+- The workflow will fail if vulnerabilities are found,.
