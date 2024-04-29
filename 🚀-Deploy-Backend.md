@@ -3,7 +3,7 @@ This reusable workflow automates the deployment process for a DES backend servic
 
 ## Workflow Triggers
 ### On Workflow Call
-This workflow is called from the DES backend service repositories when a a change is pushed into the develop branch. It can also be manually run from the desired repository. It will also be used when creating a release tag from a backend service repository if no artefacts exists for the commit associated with the tagged release version.
+This workflow is called from the DES backend service repositories when a change is pushed into the develop branch. It can also be manually run from the desired repository. It will also be used when creating a release tag from a backend service repository if no artefacts exists for the commit associated with the tagged release version.
 
 ## Environment Variables
 | Name                  | Description                             | 
