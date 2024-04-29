@@ -10,12 +10,12 @@ This workflow is called from the DES backend service repositories when a release
 |---------------------------------------|-------------|
 | AWS_ACCOUNT_ID | AWS Account ID for deployment |
 | DVSA_AWS_REGION | AWS region for deployment |
-| DES_GLOBALS_ENV_ARTEFACT_S3 | S3 bucket for storing artefacts |
+| ARTEFACT_S3 | S3 bucket for storing artefacts |
 | NVMRC | The version of NodeJS outlined in .nvmrc |
 | SERVICE_NAME | The microservice name outlined in package.json |
 | SHORT_COMMIT | The artefacts / component manifest short commit |
 | FILE_NAME | The name of the DES backend service release manifest file |
-| DES_GLOBALS_ENV_MSTEAMS_WEBHOOK_RELEASE_MANIFEST | Webhook URL for Microsoft Teams release manifest notifications |
+| MSTEAMS_WEBHOOK_RELEASE_MANIFEST | Webhook URL for Microsoft Teams release manifest notifications |
 
 ## Inputs
 | Name          | Description                                        | Options |
