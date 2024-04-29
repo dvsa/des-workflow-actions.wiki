@@ -14,11 +14,11 @@ This workflow is called from the DES backend service repositories when a change 
 | DVSA_AWS_REGION | The AWS region for deployment (defined as org secret) |
 | NVMRC | The version of NodeJS outlined in .nvmrc |
 | SERVICE_NAME | The microservice name outlined in package.json |
-| DES_GLOBALS_ENV_ARTEFACT_S3 | The S3 artefact bucket in the MGMT AWS account |
+| ARTEFACT_S3 | The S3 artefact bucket in the MGMT AWS account |
 | VERSION | The artefacts / component manifest version |
 | GIT_REV | The artefacts / component manifest short commit |
-| DES_GLOBALS_ENV_SONAR_TOKEN | SonarQube token used for authentication |
-| DES_GLOBALS_ENV_SONAR_HOST_URL | The URL for the SonarQube server |
+| SONAR_TOKEN | SonarQube token used for authentication |
+| SONAR_HOST_URL | The URL for the SonarQube server |
 | MSTEAMS_WEBHOOK | Webhook URL for the Microsoft Teams channel |
 
 ## Inputs
