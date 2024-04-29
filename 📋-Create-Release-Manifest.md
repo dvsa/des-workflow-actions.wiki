@@ -13,7 +13,7 @@ This workflow is called from the DES backend service repositories when a release
 | ARTEFACT_S3 | S3 bucket for storing artefacts |
 | NVMRC | The version of NodeJS outlined in .nvmrc |
 | SERVICE_NAME | The microservice name outlined in package.json |
-| SHORT_COMMIT | The artefacts / component manifest short commit |
+| SHORT_COMMIT | The latest short commit on the current branch in the repository |
 | FILE_NAME | The name of the DES backend service release manifest file |
 | MSTEAMS_WEBHOOK_RELEASE_MANIFEST | Webhook URL for Microsoft Teams release manifest notifications |
 
