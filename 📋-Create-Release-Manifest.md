@@ -1,5 +1,5 @@
 ## Description
-This reusable workflow automates the creation of a release manifest for a DES backend service. It performs pre-creation checks to determine if a release build is required, builds the artefact for release if necessary (using [this](https://github.com/dvsa/des-workflow-actions/wiki/🚀-Deploy-Backend), and then creates and uploads the release manifest to AWS S3. Additionally, it sends a notification to Microsoft Teams upon completion.
+This reusable workflow automates the creation of a release manifest for a DES backend service. It performs pre-creation checks to determine if a release build is required, builds the artefact for release if necessary (using [this](https://github.com/dvsa/des-workflow-actions/wiki/🚀-Deploy-Backend) reusable workflow), and then creates and uploads the release manifest to AWS S3. Additionally, it sends a notification to Microsoft Teams upon completion.
 
 ## Workflow Triggers
 ### On Workflow Call
