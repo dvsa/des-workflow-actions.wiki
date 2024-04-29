@@ -1,20 +1,28 @@
 ## Description
+This reusable workflow automates the creation of a release manifest for a DES backend service. It performs pre-creation checks to determine if a release build is required, builds the artefact for release if necessary (using [this](https://github.com/dvsa/des-workflow-actions/wiki/🚀-Deploy-Backend), and then creates and uploads the release manifest to AWS S3. Additionally, it sends a notification to Microsoft Teams upon completion.
 
 ## Workflow Triggers
-### Manual Trigger
-/
-### Scheduled Trigger
-/
-### On Push to Develop 
-/
-### Other
+### On Workflow Call
+This workflow is called from the DES backend service repositories when a release tag is created (e.g. tags matching release-*). The tag should be created across all backend repositories using the cut-release.py script in the des-release-scripts repository found [here](https://github.com/dvsa/des-release-scripts)
 
 ## Environment Variables
+| Name                                  | Description | 
+|---------------------------------------|-------------|
+| AWS_ACCOUNT_ID | AWS Account ID for deployment |
+| DVSA_AWS_REGION | AWS region for deployment |
+| DES_GLOBALS_ENV_ARTEFACT_S3 | S3 bucket for storing artefacts |
+| NVMRC | The version of NodeJS outlined in .nvmrc |
+| SERVICE_NAME | The microservice name outlined in package.json |
+| SHORT_COMMIT | The artefacts / component manifest short commit |
+| FILE_NAME | The name of the DES backend service release manifest file |
+| DES_GLOBALS_ENV_MSTEAMS_WEBHOOK_RELEASE_MANIFEST | Webhook URL for Microsoft Teams release manifest notifications |
 
 ## Inputs
-| Name          | Description          | Options                |
-|---------------|----------------------|------------------------|
-| input_name_1  | Description of input | Option 1, Option 2, ...|
-| input_name_2  | Description of input | Option 1, Option 2, ...|
-| input_name_3  | Description of input | Option 1, Option 2, ...|
+| Name          | Description                                        | Options |
+|---------------|----------------------------------------------------|---------|
+| component     | The associated Terraform component for the service | api \| drs \| dms | 
+
 ## Notes
+- This workflow assumes the presence of a `package.json` file and a `serverless.yml` file in the repository.
+- It requires appropriate AWS credentials and permissions for accessing S3 and Secrets Manager.
+- Release manifests are stored in AWS S3 for reference and tracking.
