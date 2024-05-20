@@ -3,7 +3,7 @@ This reusable workflow automates the creation of a release manifest for a DES ba
 
 ## Workflow Triggers
 ### On Workflow Call
-This workflow is called from the DES backend service repositories when a release tag is created (e.g. tags matching release-*). The tag should be created across all backend repositories using the cut-release.py script in the des-release-scripts repository found [here](https://github.com/dvsa/des-release-scripts)
+This workflow is called from the DES backend service repositories when a release tag is created (e.g. tags matching release-*). The tag should be created across all backend repositories using the cut-release.py script in the des-release-scripts repository found [here](https://github.com/dvsa/des-release-scripts).
 
 ## Environment Variables
 | Name                                  | Description | 
