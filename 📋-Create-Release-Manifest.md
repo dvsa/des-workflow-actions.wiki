@@ -28,4 +28,6 @@ This workflow is called from the DES backend service repositories when a release
 - This workflow assumes the presence of a `package.json` file and a `serverless.yml` file in the repository.
 - It requires appropriate AWS credentials and permissions for accessing S3 and Secrets Manager.
 - Release manifests are stored in AWS S3 for reference and tracking.
-- A Terraform plan will need to be run for each component in UAT to generate the release tfvar files.
+
+> [!IMPORTANT]
+> A Terraform plan will need to be run for each component in UAT to generate the release tfvar files.
