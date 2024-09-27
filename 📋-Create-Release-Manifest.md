@@ -1,7 +1,7 @@
 ## Description
 This reusable workflow automates the creation of a release manifest for a DES backend service. It performs pre-creation checks to determine if a release build is required, builds the artefact for release if necessary (using [this](https://github.com/dvsa/des-workflow-actions/wiki/🚀-Deploy-Backend) reusable workflow), and then creates and uploads the release manifest to AWS S3. Additionally, it sends a notification to Microsoft Teams upon completion.
 
-The release manifest is then combined when a Terraform Plan is run for the UAT environment for a specific component. For example, when running a plan for the API component in UAT, [this](https://github.com/dvsa/des-terraform/actions/workflows/plan.yaml) workflow will collate all API service release manifests and upload the tfvars file to S3. 
+All DES backend service release manifests within a component are then combined when a Terraform Plan is run for the UAT environment for that specific component. For example, when running a plan for the API component in UAT, [this](https://github.com/dvsa/des-workflow-actions/blob/main/.github/actions/get-tfvars/action.yaml) action will collate all API service release manifests and upload the tfvars file to S3. 
 
 ## Workflow Triggers
 ### On Workflow Call
@@ -30,4 +30,4 @@ This workflow is called from the DES backend service repositories when a release
 - Release manifests are stored in AWS S3 for reference and tracking.
 
 > [!IMPORTANT]
-> A Terraform plan will need to be run for each component in UAT to generate the release tfvar files.
+> A Terraform plan will need to be run for each component in UAT to generate the release tfvar files - this automatically happens as part of the Deploy UAT workflow.
