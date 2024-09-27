@@ -17,7 +17,7 @@ This workflow is called from the [dvsa-des-automation](https://github.com/dvsa/d
 ## Inputs
 | Name          | Description               | Options |
 |---------------|---------------------------|---------|
-| branch        | Branch name to run tests from | string |
+| branch        | Branch name to run tests from | N/A |
 | test-type     | The type of test to run | suite \| spec |
 | test-to-run   | The test suite or spec to run | default: desfull |
 
