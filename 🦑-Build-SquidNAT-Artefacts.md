@@ -1,5 +1,5 @@
 ## Description
-This workflow builds either a certificate or a config file for a SquidNAT EC2 instance based on the provided input. It also creates a matrix depending on what artefact needs to be built and for which AWS components depending on the workflow trigger.
+This workflow builds either a certificate or a config file for a SquidNAT EC2 instance based on the provided input. It also determines if a certificate or config build is required when a change is pushed to the base branch. 
 
 ## Workflow Triggers
 ### On Workflow Call
@@ -16,6 +16,9 @@ This workflow is called from the [des-squidnat](https://github.com/dvsa/des-squi
 | branch | The branch to build an artefact/s against | N/A |
 | desired-artefact | The type of artefact to build | config \| certificate |
 | github-event-name | The event that triggered the workflow | workflow_dispatch \| push |
+
+## Artefacts
+- The certificate and config file is uploaded to S3 once built.
 
 ## Notes
 - Requires the secrets: AWS_ACCOUNT_ID & DVSA_AWS_REGION
