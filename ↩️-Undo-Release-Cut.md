@@ -13,11 +13,11 @@ This workflow is called from the des-devops repository.
 ## Inputs
 | Name          | Description                                        | Options |
 |---------------|----------------------------------------------------|---------|
-| branch-to-delete | The release branch to delete | N/A |
-| tag-to-delete | The release tag to delete | N/A |
+| branch-to-delete | The name of the release branch to delete | N/A |
+| tag-to-delete | The name of the release tag to delete | N/A |
 | delete-release-branch | Whether to delete the release branch | true \| false |
 | delete-release-tag | Whether to delete the release tag | true \| false |
-| release-type | The release branch to delete | frontend \| backend \| full |
+| release-type | What repositories to perform actions on | frontend \| backend \| full |
 
 ## Notes
 - TBC
