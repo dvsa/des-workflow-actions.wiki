@@ -23,4 +23,4 @@ This workflow is called from the des-devops repository.
 - TBC
 
 > [!IMPORTANT]
-> When adding a new repository to the repositories.json secret, ensure it's added at the end of the list within its corresponding component (frontend/backend). This ensures the workflow produces accurate release changelogs by accommodating the absence of prior release branches for new repositories. Note that this is currently limited to only one new repository being added to a component per release.
+> When updating the repositories.json secret to add an additional repository, do not replace the first object in the corresponding component array (frontend/backend) as the release tag & branch history is pulled from the first object in the component array. 
