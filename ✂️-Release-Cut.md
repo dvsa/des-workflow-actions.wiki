@@ -20,7 +20,9 @@ This workflow is called from the des-devops repository when a release branch is 
 | release-type | What repositories to perform actions on | frontend \| backend \| full |
 
 ## Notes
-- TBC
+- The 'default' base branch input is transformed for each repository to the corresponding base branch detailed in the repo object in the repositories.json
+- Supports the addition of new repositories being added to the repositories.json by falling back to the default branch on branch creation, and by setting the previous release tag (used for generating release changelog) to an empty string, which results in the `--notes-start-tag` argument not being set 
+- Obtains list of release branches and tags from the first repo within the repositories.json for a release component to limit number of API calls made
 
 > [!IMPORTANT]
 > When updating the repositories.json secret to add an additional repository, do not replace the first object in the corresponding component array (frontend/backend) as the release tag & branch history is pulled from the first object in the component array. 
