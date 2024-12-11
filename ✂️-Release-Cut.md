@@ -1,5 +1,7 @@
 ## Description
-This workflows enables the creation of a release branch and/or release tag across all frontend and/or backend repositories contained within the repositories.json stored in AWS Secrets Manager. The `base-branch` input is required when creating a release branch to indicate whether it should be cut from the default branch, or a previous release branch. The workflow includes a step to validate that the input branches match the pattern 'release.x.x.x'. Release tags and release notes are automatically generated. Once a tag is generated for a repository, the [📋 Create Release Manifest](https://github.com/dvsa/des-workflow-actions/blob/main/.github/workflows/release-manifest.yaml) workflow will build an artefact if one does not exist and generate the tfvars for that service for later use.
+This workflows enables the creation of a release branch and/or release tag across all frontend and/or backend repositories contained within the repositories.json stored in AWS Secrets Manager. The `base-branch` input is required when creating a release branch to indicate whether it should be cut from the default branch, or a previous release branch. The workflow includes a step to validate that the input branches match the pattern 'release.x.x.x'. 
+
+Release tags and release notes are automatically generated. Once a tag is generated for a repository, the [📋 Create Release Manifest](https://github.com/dvsa/des-workflow-actions/blob/main/.github/workflows/release-manifest.yaml) workflow will build an artefact if one does not exist and generate the tfvars for that service for later use.
 
 ## Workflow Triggers
 ### On Workflow Call
